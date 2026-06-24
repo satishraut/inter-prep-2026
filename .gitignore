@@ -1,0 +1,5 @@
+.venv/
+main.py
+.python-version
+pyproject.toml
+uv.lock
